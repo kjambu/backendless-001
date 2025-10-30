@@ -1,0 +1,6 @@
+framework module Pods_backendless_001 {
+  umbrella header "Pods-backendless-001-umbrella.h"
+
+  export *
+  module * { export * }
+}
